@@ -1,0 +1,2 @@
+# SistemaGestaoEducacional
+Sistema de Gestão Educacional desenvolvido em Java como projeto prático de aplicação dos conceitos de Programação Orientada a Objetos.  O sistema permite cadastrar alunos, professores e cursos, criar turmas, matricular alunos, registrar avaliações e gerar relatórios.  O projeto aplica conceitos de encapsulamento, herança, abstração e polimorfismo, além de utilizar interfaces, classes abstratas e organização em camadas (model, repository, service e ui).  Desenvolvido em Java, com interface interativa via terminal.
